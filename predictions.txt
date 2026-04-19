@@ -1,0 +1,10 @@
+0.png -> t       e
+1.png -> t         
+2.png -> t t    
+3.png -> t e      e
+4.png -> t   e e
+5.png -> t e      e
+6.png -> t  e     e
+7.png -> t         e
+8.png -> t 
+9.png -> t 
